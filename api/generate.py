@@ -4,7 +4,7 @@ import os
 import urllib.request
 import urllib.error
 
-MODEL = "gemini-2.5-flash"
+MODEL = "gemini-flash-latest"
 API_URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
 
 
